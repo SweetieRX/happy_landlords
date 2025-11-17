@@ -17,7 +17,6 @@ include_directories(
         "/usr/local/ssl/include"
 )
 
-:q；
 add_subdirectory(common)
 add_subdirectory(http)
 add_subdirectory(reactor)
